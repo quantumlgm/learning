@@ -257,8 +257,22 @@ https://github.com/quantumlgm/learning/tree/main/knowledge-base/Python
 **Net Time:** ~12.5 h          
 
 **Materials:**        
-- AI          
+- AI
+      
+    
+## Celery        
+     
+**Start:** 16.10.2026               
+**End:** 25.10.2026                
+**Total duration:** 10              
+**Net Time:** ~ 25 h             
+
+**Materials:**           
+- AI             
   
+**Status:** Completed ✅
+  
+
 **Status:** Completed ✅
   
 
