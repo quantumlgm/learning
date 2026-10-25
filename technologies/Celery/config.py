@@ -12,7 +12,8 @@ class Settings(BaseSettings):
         "tasks.show_info": {"queue": "work_info"}, 
         "tasks.add": {"queue": "work_add"}, 
         "tasks.divide": {"queue": "work_add"}, 
-        "tasks.slow_task": {"queue": "experemental"}
+        "tasks.slow_task": {"queue": "experemental"},
+        "tasks.crash_task": {"queue": "experemental"},
     }
     beat_schedule: dict[str, dict] = {
         "check_info_beat": {
@@ -22,6 +23,7 @@ class Settings(BaseSettings):
             "options": {"queue": "work_info"}
         }
     }
+    task_reject_on_worker_lost: bool = True    
 
 
 settings = Settings()
