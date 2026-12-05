@@ -1,5 +1,9 @@
 <h1 align="center"> Developer Learning Journey </h1>
 
+<p align="center">
+  🌐 <a href="README.md">English</a> | <a href="README.ru.md">Русский</a>
+</p>
+
 <p>
   Here I document my learning journey and growth as a software developer. Artificial intelligence helps me create practical tasks that closely resemble real-world challenges, while I independently design solutions, write the code, and document the entire learning process.
 </p>
